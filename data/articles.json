@@ -1,5 +1,38 @@
 [
   {
+    "id": "4d98047cd6d2c8a8ccac",
+    "title": "Ranger Suarez Game Log - MLB",
+    "source": "FOX Sports",
+    "author": "Ranger Suarez",
+    "url": "https://www.foxsports.com/mlb/ranger-suarez-player-game-log?category=standard&season=2018",
+    "published_iso": "2026-12-16T13:19:43+00:00",
+    "published_rfc2822": "Wed, 16 Dec 2026 13:19:43 +0000",
+    "body": "GS - Game Started \nGP - Game Played \nIP - Innings Pitched \nBF - Batters Faced \nAB - Opponent At Bats \nH - Hits \n2B - Doubles \n3B - Triples \nHR - Home Runs Allowed \nR - Runs \nER - Earned Runs \nSO - Strikeouts \nBB - Walks \nGIDP - Grounded Into Double Plays \nHBP - Hit By Pitch \nGB - Groundballs \nFB - Flyballs \nWHIP - Walks Plus Hits Per Inning \nERA - Earned Run Average",
+    "article_date": "2026-12-16",
+    "tracked_people": [
+      {
+        "name": "Ranger Suárez",
+        "role": "Starting Pitcher",
+        "status": "Active",
+        "type": "player",
+        "id": 18,
+        "batch": 1
+      }
+    ],
+    "source_languages": [],
+    "source_countries": [
+      "US English"
+    ],
+    "discovery_sources": [
+      "Google News"
+    ],
+    "original_title": "Ranger Suarez Game Log - MLB",
+    "original_body": "GS - Game Started \nGP - Game Played \nIP - Innings Pitched \nBF - Batters Faced \nAB - Opponent At Bats \nH - Hits \n2B - Doubles \n3B - Triples \nHR - Home Runs Allowed \nR - Runs \nER - Earned Runs \nSO - Strikeouts \nBB - Walks \nGIDP - Grounded Into Double Plays \nHBP - Hit By Pitch \nGB - Groundballs \nFB - Flyballs \nWHIP - Walks Plus Hits Per Inning \nERA - Earned Run Average",
+    "rss_title": "Ranger Suarez Game Log - MLB",
+    "rss_body": "GS - Game Started \nGP - Game Played \nIP - Innings Pitched \nBF - Batters Faced \nAB - Opponent At Bats \nH - Hits \n2B - Doubles \n3B - Triples \nHR - Home Runs Allowed \nR - Runs \nER - Earned Runs \nSO - Strikeouts \nBB - Walks \nGIDP - Grounded Into Double Plays \nHBP - Hit By Pitch \nGB - Groundballs \nFB - Flyballs \nWHIP - Walks Plus Hits Per Inning \nERA - Earned Run Average",
+    "translation_status": "fallback_original"
+  },
+  {
     "id": "12bd263f0331e6d8594c",
     "title": "Cubs are getting their money’s worth from Alex Bregman even during MLB lockout",
     "source": "Cubbies Crib",
